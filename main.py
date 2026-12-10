@@ -8,7 +8,7 @@ Deterministic, no network access.
 import os
 
 ENTRY = (
-    "I ran the full suite, all 214 tests green, on last Tuesday's branch "
+    "I ran the full suite, all 214 tests green, on yesterday's branch "
     "where this bug doesn't exist yet."
 )
 
